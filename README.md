@@ -4,6 +4,20 @@
 
 ---
 
+## 📖 Table of Contents
+
+- [✨ Key Features](#-key-features)
+- [🛠️ Technology Stack](#-technology-stack)
+- [📁 Repository Structure](#-repository-structure)
+- [🚀 Getting Started](#-getting-started)
+  - [Prerequisites](#prerequisites)
+  - [1️⃣ Backend Setup](#1-backend-setup)
+  - [2️⃣ Frontend Setup](#2-frontend-setup)
+- [🌐 Production Deployment](#-production-deployment)
+- [🛡️ License](#-license)
+
+---
+
 ## ✨ Key Features
 
 - 🎯 **Structured 4-Round Interview Pipeline**:
